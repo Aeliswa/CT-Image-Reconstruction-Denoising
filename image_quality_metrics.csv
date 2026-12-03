@@ -1,0 +1,5 @@
+Method,PSNR (dB),SSIM
+Noisy,23.43,0.3221
+Gaussian,22.85,0.4792
+Median,21.11,0.6464
+Bilateral,28.13,0.4621
