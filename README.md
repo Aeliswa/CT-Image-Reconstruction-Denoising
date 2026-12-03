@@ -1,44 +1,30 @@
-CT Image Reconstruction and Denoising
+Preliminary Experimental Results
 
-An exploratory computational imaging project using Python, image processing and deep learning.
+A simulated Shepp–Logan phantom was used to explore image denoising and image quality assessment.
 
-Project Overview
+Evaluation Metrics
 
-This project explores computational methods for improving the quality of CT images through image preprocessing, denoising and reconstruction techniques.
+- PSNR (Peak Signal-to-Noise Ratio): Measures pixel-level reconstruction error.
+- SSIM (Structural Similarity Index): Evaluates structural similarity between the reference and processed images.
 
-The objective is to understand how image processing and deep learning approaches can contribute to improved image quality and support intelligent imaging systems.
+Results
 
-Objectives
+Method| PSNR (dB)| SSIM
+Noisy Image| 23.43| 0.3221
+Gaussian Filter| 22.85| 0.4792
+Median Filter| 21.11| 0.6464
+Bilateral Filter| 28.13| 0.4621
 
-- Explore CT image characteristics and image preprocessing techniques.
-- Investigate image denoising methods.
-- Study fundamental CT image reconstruction concepts.
-- Explore deep learning approaches for image enhancement.
-- Evaluate image quality using appropriate quantitative metrics.
+Observations
 
-Technologies
+- Bilateral filtering achieved the highest PSNR of 28.13 dB.
+- Median filtering achieved the highest SSIM of 0.6464.
+- Different denoising methods exhibit different trade-offs between pixel-level error and structural similarity.
 
-- Python
-- NumPy
-- OpenCV
-- Matplotlib
-- PyTorch (planned)
+Limitations
 
-Planned Implementation
+This experiment uses a simulated phantom and synthetic Gaussian noise. Results are preliminary and may not generalize to real CT scans. Further experiments with real or validated simulated CT datasets and additional noise models are needed.
 
-1. Dataset exploration and preprocessing.
-2. Image noise analysis.
-3. Implementation of denoising techniques.
-4. Exploration of reconstruction methods.
-5. Image quality evaluation and comparison.
+Output
 
-Project Status
-Initial project setup and learning phase.
-
-Research Interest
-
-Computational Imaging | Artificial Intelligence | Deep Learning | Medical Image Processing
-
----
-
-This is an academic learning and research project.
+See "Denoising Comparison Graph" (denoising_comparison.png) and "Image Quality Metrics" (image_quality_metrics.csv).
